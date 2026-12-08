@@ -6,7 +6,7 @@ A deal operating system for India's creator economy. Inflo gives creators and br
 
 [Watch the demo](docs/media/inflo-demo.mp4) · Open the clickable prototype: download [`docs/mockups/inflo-one.html`](docs/mockups/inflo-one.html) and open it in a browser.
 
-**Status:** pre-launch prototype, not a registered company. "Inflo" is a working name. Built by two co-founders: Devasri (product and design) and Keshav Peri (technology).
+**Status:** pre-launch prototype. "Inflo" is a working name.
 
 ## The problem
 
@@ -26,11 +26,11 @@ The production app is an Expo (React Native) client for web and mobile, a Python
 
 AI runs behind a single service layer so the model provider can be swapped. Everything runs on free tiers.
 
-## How we built it
+## How it was built
 
-Devasri ran the product and design side: the brand, the design system and token set, a custom icon library and the high-fidelity HTML prototypes in `docs/mockups/`.
+Design came first: a brand, a design system and token set, a custom icon library and high-fidelity HTML prototypes of the main screens (`docs/mockups/`). Then ten design documents before any code: stack, scope, a 42-table data model, the deal state machine, roles and permissions, the API split, the AI parser, notifications and security, plus a phased workplan.
 
-Keshav owns the technology. He wrote ten design documents before any code (stack, scope, a 42-table data model, the deal state machine, roles and permissions, API split, AI parser, notifications and security) and a phased workplan, then built the app with Claude Code working from that spec. Each feature is traced from requirement to code to test in `docs/rtm.md`; 76 features are marked built so far.
+The app is built with Claude Code working from that spec. Each feature is traced from requirement to code to test in `docs/rtm.md`; 76 features are marked built so far.
 
 ## Tech
 
